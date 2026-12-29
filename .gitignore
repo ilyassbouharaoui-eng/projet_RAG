@@ -1,0 +1,15 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Variables d'environnement (clé API !)
+.env
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Base de données vectorielle locale (on la générera en local)
+chroma_db/
+*.faiss
+*.pkl
